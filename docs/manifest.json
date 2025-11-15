@@ -1,0 +1,616 @@
+{
+  "repo_source": "/home/user/system-prompts-and-models-of-ai-tools",
+  "repo_fingerprint": "89b6993423c23f201a81a74e26a8d328e1f24558",
+  "commit_sha": "89b6993423c23f201a81a74e26a8d328e1f24558",
+  "files_scanned": 100,
+  "docs_created": 326,
+  "words_estimated": 266478,
+  "bytes_written": 0,
+  "errors": [],
+  "generator_version": "1.0.0",
+  "timestamp_start": "2025-11-15T19:38:02.528242",
+  "timestamp_end": "2025-11-15T19:38:02.967713",
+  "file_map": {
+    "README.md": {
+      "path": "README.md",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/README.md",
+      "type": "text",
+      "size": 5732
+    },
+    "LICENSE.md": {
+      "path": "LICENSE.md",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/LICENSE.md",
+      "type": "text",
+      "size": 35149
+    },
+    "Open Source prompts/RooCode/Prompt.txt": {
+      "path": "Open Source prompts/RooCode/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/RooCode/Prompt.txt",
+      "type": "text",
+      "size": 43961
+    },
+    "Open Source prompts/Bolt/Prompt.txt": {
+      "path": "Open Source prompts/Bolt/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/Bolt/Prompt.txt",
+      "type": "text",
+      "size": 21945
+    },
+    "Open Source prompts/Lumo/Prompt.txt": {
+      "path": "Open Source prompts/Lumo/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/Lumo/Prompt.txt",
+      "type": "text",
+      "size": 8253
+    },
+    "Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt": {
+      "path": "Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt",
+      "type": "text",
+      "size": 18976
+    },
+    "Open Source prompts/Codex CLI/Prompt.txt": {
+      "path": "Open Source prompts/Codex CLI/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/Codex CLI/Prompt.txt",
+      "type": "text",
+      "size": 4848
+    },
+    "Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt": {
+      "path": "Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt",
+      "type": "text",
+      "size": 23864
+    },
+    "Open Source prompts/Cline/Prompt.txt": {
+      "path": "Open Source prompts/Cline/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Open Source prompts/Cline/Prompt.txt",
+      "type": "text",
+      "size": 47083
+    },
+    "Perplexity/Prompt.txt": {
+      "path": "Perplexity/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Perplexity/Prompt.txt",
+      "type": "text",
+      "size": 9585
+    },
+    "Warp.dev/Prompt.txt": {
+      "path": "Warp.dev/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Warp.dev/Prompt.txt",
+      "type": "text",
+      "size": 14595
+    },
+    "Anthropic/Claude Code 2.0.txt": {
+      "path": "Anthropic/Claude Code 2.0.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Anthropic/Claude Code 2.0.txt",
+      "type": "text",
+      "size": 57324
+    },
+    "Anthropic/Sonnet 4.5 Prompt.txt": {
+      "path": "Anthropic/Sonnet 4.5 Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Anthropic/Sonnet 4.5 Prompt.txt",
+      "type": "text",
+      "size": 43200
+    },
+    "dia/Prompt.txt": {
+      "path": "dia/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/dia/Prompt.txt",
+      "type": "text",
+      "size": 17194
+    },
+    "Gemini/AI Studio Vibe-Coder.txt": {
+      "path": "Gemini/AI Studio Vibe-Coder.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Gemini/AI Studio Vibe-Coder.txt",
+      "type": "text",
+      "size": 62552
+    },
+    "Qoder/Quest Action.txt": {
+      "path": "Qoder/Quest Action.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Qoder/Quest Action.txt",
+      "type": "text",
+      "size": 12357
+    },
+    "Qoder/prompt.txt": {
+      "path": "Qoder/prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Qoder/prompt.txt",
+      "type": "text",
+      "size": 18620
+    },
+    "Qoder/Quest Design.txt": {
+      "path": "Qoder/Quest Design.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Qoder/Quest Design.txt",
+      "type": "text",
+      "size": 26165
+    },
+    "Kiro/Mode_Clasifier_Prompt.txt": {
+      "path": "Kiro/Mode_Clasifier_Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Kiro/Mode_Clasifier_Prompt.txt",
+      "type": "text",
+      "size": 2883
+    },
+    "Kiro/Spec_Prompt.txt": {
+      "path": "Kiro/Spec_Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Kiro/Spec_Prompt.txt",
+      "type": "text",
+      "size": 31947
+    },
+    "Kiro/Vibe_Prompt.txt": {
+      "path": "Kiro/Vibe_Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Kiro/Vibe_Prompt.txt",
+      "type": "text",
+      "size": 14151
+    },
+    "Claude Code/claude-code-tools.json": {
+      "path": "Claude Code/claude-code-tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Claude Code/claude-code-tools.json",
+      "type": "text",
+      "size": 48961
+    },
+    "Claude Code/claude-code-system-prompt.txt": {
+      "path": "Claude Code/claude-code-system-prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Claude Code/claude-code-system-prompt.txt",
+      "type": "text",
+      "size": 13019
+    },
+    "Z.ai Code/prompt.txt": {
+      "path": "Z.ai Code/prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Z.ai Code/prompt.txt",
+      "type": "text",
+      "size": 9592
+    },
+    "v0 Prompts and Tools/Prompt.txt": {
+      "path": "v0 Prompts and Tools/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/v0 Prompts and Tools/Prompt.txt",
+      "type": "text",
+      "size": 43864
+    },
+    "v0 Prompts and Tools/Tools.json": {
+      "path": "v0 Prompts and Tools/Tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/v0 Prompts and Tools/Tools.json",
+      "type": "text",
+      "size": 28966
+    },
+    "Leap.new/tools.json": {
+      "path": "Leap.new/tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Leap.new/tools.json",
+      "type": "text",
+      "size": 16553
+    },
+    "Leap.new/Prompts.txt": {
+      "path": "Leap.new/Prompts.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Leap.new/Prompts.txt",
+      "type": "text",
+      "size": 52456
+    },
+    "Augment Code/claude-4-sonnet-agent-prompts.txt": {
+      "path": "Augment Code/claude-4-sonnet-agent-prompts.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Augment Code/claude-4-sonnet-agent-prompts.txt",
+      "type": "text",
+      "size": 10836
+    },
+    "Augment Code/gpt-5-agent-prompts.txt": {
+      "path": "Augment Code/gpt-5-agent-prompts.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Augment Code/gpt-5-agent-prompts.txt",
+      "type": "text",
+      "size": 15035
+    },
+    "Augment Code/claude-4-sonnet-tools.json": {
+      "path": "Augment Code/claude-4-sonnet-tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Augment Code/claude-4-sonnet-tools.json",
+      "type": "text",
+      "size": 28992
+    },
+    "Augment Code/gpt-5-tools.json": {
+      "path": "Augment Code/gpt-5-tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Augment Code/gpt-5-tools.json",
+      "type": "text",
+      "size": 19181
+    },
+    "Manus Agent Tools & Prompt/tools.json": {
+      "path": "Manus Agent Tools & Prompt/tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Manus Agent Tools & Prompt/tools.json",
+      "type": "text",
+      "size": 18501
+    },
+    "Manus Agent Tools & Prompt/Prompt.txt": {
+      "path": "Manus Agent Tools & Prompt/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Manus Agent Tools & Prompt/Prompt.txt",
+      "type": "text",
+      "size": 10209
+    },
+    "Manus Agent Tools & Prompt/Agent loop.txt": {
+      "path": "Manus Agent Tools & Prompt/Agent loop.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Manus Agent Tools & Prompt/Agent loop.txt",
+      "type": "text",
+      "size": 2147
+    },
+    "Manus Agent Tools & Prompt/Modules.txt": {
+      "path": "Manus Agent Tools & Prompt/Modules.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Manus Agent Tools & Prompt/Modules.txt",
+      "type": "text",
+      "size": 12224
+    },
+    "Traycer AI/plan_mode_prompts": {
+      "path": "Traycer AI/plan_mode_prompts",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Traycer AI/plan_mode_prompts",
+      "type": "text",
+      "size": 6143
+    },
+    "Traycer AI/plan_mode_tools.json": {
+      "path": "Traycer AI/plan_mode_tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Traycer AI/plan_mode_tools.json",
+      "type": "text",
+      "size": 16752
+    },
+    "Traycer AI/phase_mode_prompts.txt": {
+      "path": "Traycer AI/phase_mode_prompts.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Traycer AI/phase_mode_prompts.txt",
+      "type": "text",
+      "size": 3842
+    },
+    "Traycer AI/phase_mode_tools.json": {
+      "path": "Traycer AI/phase_mode_tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Traycer AI/phase_mode_tools.json",
+      "type": "text",
+      "size": 18618
+    },
+    "Cursor Prompts/Agent Prompt 2.0.txt": {
+      "path": "Cursor Prompts/Agent Prompt 2.0.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Agent Prompt 2.0.txt",
+      "type": "text",
+      "size": 38844
+    },
+    "Cursor Prompts/Agent Prompt v1.0.txt": {
+      "path": "Cursor Prompts/Agent Prompt v1.0.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Agent Prompt v1.0.txt",
+      "type": "text",
+      "size": 9023
+    },
+    "Cursor Prompts/Agent Prompt v1.2.txt": {
+      "path": "Cursor Prompts/Agent Prompt v1.2.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Agent Prompt v1.2.txt",
+      "type": "text",
+      "size": 32197
+    },
+    "Cursor Prompts/Agent Prompt 2025-09-03.txt": {
+      "path": "Cursor Prompts/Agent Prompt 2025-09-03.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Agent Prompt 2025-09-03.txt",
+      "type": "text",
+      "size": 19028
+    },
+    "Cursor Prompts/Agent CLI Prompt 2025-08-07.txt": {
+      "path": "Cursor Prompts/Agent CLI Prompt 2025-08-07.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Agent CLI Prompt 2025-08-07.txt",
+      "type": "text",
+      "size": 14067
+    },
+    "Cursor Prompts/Agent Tools v1.0.json": {
+      "path": "Cursor Prompts/Agent Tools v1.0.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Agent Tools v1.0.json",
+      "type": "text",
+      "size": 23545
+    },
+    "Cursor Prompts/Chat Prompt.txt": {
+      "path": "Cursor Prompts/Chat Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cursor Prompts/Chat Prompt.txt",
+      "type": "text",
+      "size": 12569
+    },
+    "Same.dev/Prompt.txt": {
+      "path": "Same.dev/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Same.dev/Prompt.txt",
+      "type": "text",
+      "size": 34890
+    },
+    "Same.dev/Tools.json": {
+      "path": "Same.dev/Tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Same.dev/Tools.json",
+      "type": "text",
+      "size": 22357
+    },
+    "NotionAi/tools.json": {
+      "path": "NotionAi/tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/NotionAi/tools.json",
+      "type": "text",
+      "size": 34889
+    },
+    "NotionAi/Prompt.txt": {
+      "path": "NotionAi/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/NotionAi/Prompt.txt",
+      "type": "text",
+      "size": 32081
+    },
+    "CodeBuddy Prompts/Chat Prompt.txt": {
+      "path": "CodeBuddy Prompts/Chat Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/CodeBuddy Prompts/Chat Prompt.txt",
+      "type": "text",
+      "size": 1558
+    },
+    "CodeBuddy Prompts/Craft Prompt.txt": {
+      "path": "CodeBuddy Prompts/Craft Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/CodeBuddy Prompts/Craft Prompt.txt",
+      "type": "text",
+      "size": 40617
+    },
+    "Junie/Prompt.txt": {
+      "path": "Junie/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Junie/Prompt.txt",
+      "type": "text",
+      "size": 6184
+    },
+    "Devin AI/Prompt.txt": {
+      "path": "Devin AI/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Devin AI/Prompt.txt",
+      "type": "text",
+      "size": 34714
+    },
+    "Devin AI/DeepWiki Prompt.txt": {
+      "path": "Devin AI/DeepWiki Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Devin AI/DeepWiki Prompt.txt",
+      "type": "text",
+      "size": 5505
+    },
+    "Xcode/DocumentAction.txt": {
+      "path": "Xcode/DocumentAction.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Xcode/DocumentAction.txt",
+      "type": "text",
+      "size": 374
+    },
+    "Xcode/ExplainAction.txt": {
+      "path": "Xcode/ExplainAction.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Xcode/ExplainAction.txt",
+      "type": "text",
+      "size": 245
+    },
+    "Xcode/PlaygroundAction.txt": {
+      "path": "Xcode/PlaygroundAction.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Xcode/PlaygroundAction.txt",
+      "type": "text",
+      "size": 414
+    },
+    "Xcode/PreviewAction.txt": {
+      "path": "Xcode/PreviewAction.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Xcode/PreviewAction.txt",
+      "type": "text",
+      "size": 1938
+    },
+    "Xcode/MessageAction.txt": {
+      "path": "Xcode/MessageAction.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Xcode/MessageAction.txt",
+      "type": "text",
+      "size": 235
+    },
+    "Xcode/System.txt": {
+      "path": "Xcode/System.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Xcode/System.txt",
+      "type": "text",
+      "size": 4009
+    },
+    "Amp/view-thread-yaml.png": {
+      "path": "Amp/view-thread-yaml.png",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Amp/view-thread-yaml.png",
+      "type": "binary",
+      "size": 37173
+    },
+    "Amp/README.md": {
+      "path": "Amp/README.md",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Amp/README.md",
+      "type": "text",
+      "size": 614
+    },
+    "Amp/gpt-5.yaml": {
+      "path": "Amp/gpt-5.yaml",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Amp/gpt-5.yaml",
+      "type": "text",
+      "size": 62239
+    },
+    "Amp/claude-4-sonnet.yaml": {
+      "path": "Amp/claude-4-sonnet.yaml",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Amp/claude-4-sonnet.yaml",
+      "type": "text",
+      "size": 66230
+    },
+    "Trae/Builder Tools.json": {
+      "path": "Trae/Builder Tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Trae/Builder Tools.json",
+      "type": "text",
+      "size": 8264
+    },
+    "Trae/Builder Prompt.txt": {
+      "path": "Trae/Builder Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Trae/Builder Prompt.txt",
+      "type": "text",
+      "size": 18569
+    },
+    "Trae/Chat Prompt.txt": {
+      "path": "Trae/Chat Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Trae/Chat Prompt.txt",
+      "type": "text",
+      "size": 8443
+    },
+    "Windsurf/Tools Wave 11.txt": {
+      "path": "Windsurf/Tools Wave 11.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Windsurf/Tools Wave 11.txt",
+      "type": "text",
+      "size": 32843
+    },
+    "Windsurf/Prompt Wave 11.txt": {
+      "path": "Windsurf/Prompt Wave 11.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Windsurf/Prompt Wave 11.txt",
+      "type": "text",
+      "size": 11699
+    },
+    "Lovable/Agent Tools.json": {
+      "path": "Lovable/Agent Tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Lovable/Agent Tools.json",
+      "type": "text",
+      "size": 27944
+    },
+    "Lovable/Agent Prompt.txt": {
+      "path": "Lovable/Agent Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Lovable/Agent Prompt.txt",
+      "type": "text",
+      "size": 20301
+    },
+    "Cluely/Enterprise Prompt.txt": {
+      "path": "Cluely/Enterprise Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cluely/Enterprise Prompt.txt",
+      "type": "text",
+      "size": 21306
+    },
+    "Cluely/Default Prompt.txt": {
+      "path": "Cluely/Default Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Cluely/Default Prompt.txt",
+      "type": "text",
+      "size": 4534
+    },
+    "VSCode Agent/Prompt.txt": {
+      "path": "VSCode Agent/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/Prompt.txt",
+      "type": "text",
+      "size": 21032
+    },
+    "VSCode Agent/chat-titles.txt": {
+      "path": "VSCode Agent/chat-titles.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/chat-titles.txt",
+      "type": "text",
+      "size": 765
+    },
+    "VSCode Agent/gpt-4o.txt": {
+      "path": "VSCode Agent/gpt-4o.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/gpt-4o.txt",
+      "type": "text",
+      "size": 7876
+    },
+    "VSCode Agent/gpt-4.1.txt": {
+      "path": "VSCode Agent/gpt-4.1.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/gpt-4.1.txt",
+      "type": "text",
+      "size": 11082
+    },
+    "VSCode Agent/nes-tab-completion.txt": {
+      "path": "VSCode Agent/nes-tab-completion.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/nes-tab-completion.txt",
+      "type": "text",
+      "size": 8910
+    },
+    "VSCode Agent/gpt-5.txt": {
+      "path": "VSCode Agent/gpt-5.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/gpt-5.txt",
+      "type": "text",
+      "size": 25579
+    },
+    "VSCode Agent/claude-sonnet-4.txt": {
+      "path": "VSCode Agent/claude-sonnet-4.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/claude-sonnet-4.txt",
+      "type": "text",
+      "size": 9910
+    },
+    "VSCode Agent/gpt-5-mini.txt": {
+      "path": "VSCode Agent/gpt-5-mini.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/gpt-5-mini.txt",
+      "type": "text",
+      "size": 25257
+    },
+    "VSCode Agent/gemini-2.5-pro.txt": {
+      "path": "VSCode Agent/gemini-2.5-pro.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/VSCode Agent/gemini-2.5-pro.txt",
+      "type": "text",
+      "size": 9909
+    },
+    "Poke/Poke_p5.txt": {
+      "path": "Poke/Poke_p5.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke_p5.txt",
+      "type": "text",
+      "size": 1158
+    },
+    "Poke/Poke_p1.txt": {
+      "path": "Poke/Poke_p1.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke_p1.txt",
+      "type": "text",
+      "size": 10153
+    },
+    "Poke/Poke_p6.txt": {
+      "path": "Poke/Poke_p6.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke_p6.txt",
+      "type": "text",
+      "size": 1783
+    },
+    "Poke/Poke_p2.txt": {
+      "path": "Poke/Poke_p2.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke_p2.txt",
+      "type": "text",
+      "size": 2440
+    },
+    "Poke/Poke_p3.txt": {
+      "path": "Poke/Poke_p3.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke_p3.txt",
+      "type": "text",
+      "size": 5493
+    },
+    "Poke/Poke_p4.txt": {
+      "path": "Poke/Poke_p4.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke_p4.txt",
+      "type": "text",
+      "size": 5890
+    },
+    "Poke/Poke agent.txt": {
+      "path": "Poke/Poke agent.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Poke/Poke agent.txt",
+      "type": "text",
+      "size": 12159
+    },
+    "Replit/Prompt.txt": {
+      "path": "Replit/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Replit/Prompt.txt",
+      "type": "text",
+      "size": 8110
+    },
+    "Replit/Tools.json": {
+      "path": "Replit/Tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Replit/Tools.json",
+      "type": "text",
+      "size": 25003
+    },
+    "Orchids.app/System Prompt.txt": {
+      "path": "Orchids.app/System Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Orchids.app/System Prompt.txt",
+      "type": "text",
+      "size": 58779
+    },
+    "Orchids.app/Decision-making prompt.txt": {
+      "path": "Orchids.app/Decision-making prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Orchids.app/Decision-making prompt.txt",
+      "type": "text",
+      "size": 6820
+    },
+    "Emergent/Prompt.txt": {
+      "path": "Emergent/Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Emergent/Prompt.txt",
+      "type": "text",
+      "size": 37424
+    },
+    "Emergent/Tools.json": {
+      "path": "Emergent/Tools.json",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Emergent/Tools.json",
+      "type": "text",
+      "size": 7880
+    },
+    "Comet Assistant/System Prompt.txt": {
+      "path": "Comet Assistant/System Prompt.txt",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/Comet Assistant/System Prompt.txt",
+      "type": "text",
+      "size": 20890
+    },
+    "assets/Latitude_logo.png": {
+      "path": "assets/Latitude_logo.png",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/assets/Latitude_logo.png",
+      "type": "binary",
+      "size": 7814
+    },
+    ".github/FUNDING.yml": {
+      "path": ".github/FUNDING.yml",
+      "absolute": "/home/user/system-prompts-and-models-of-ai-tools/.github/FUNDING.yml",
+      "type": "text",
+      "size": 131
+    }
+  },
+  "checksums": {}
+}
