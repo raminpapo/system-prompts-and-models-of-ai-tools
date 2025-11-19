@@ -1,0 +1,221 @@
+# Lovable - Keyword Index
+
+This file merges keywords from all files in this directory.
+
+
+## .
+
+- **./app.css** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## /
+
+- **/default-avatar.png** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## A
+
+- **action** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **actions** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **actually** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **add** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **add_secret** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **added** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **adjust** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **after** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **all** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **already** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **always** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **analytics** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **analyze** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **angular** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **animations** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **any** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **api** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **app** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **application** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **apply** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **architecture** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **array** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **ask** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **assume** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **auth/row-level-security\** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **avoid** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+
+## B
+
+- **backend** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **based** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **batch** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **beautiful** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **before** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **better** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **boolean** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## C
+
+- **calling** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **calls** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **canonical** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **car\** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **cardinal** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **case_sensitive** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **cases** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **category** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **check** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **choose** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **clarifying** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **class** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **clean** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **code** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **coding** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **color** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **colors** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **comma** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **common** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **communicate** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **complete** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **component** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **concise** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **conclude** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **cons** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **console.log(** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **const** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **content** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **context** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **correct** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **create** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **created** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **creep** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **critical** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **css** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **current** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+
+## D
+
+- **daily** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **database** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **date** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **debugging** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **decision** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **default** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **defaults** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **define** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **delete** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **dependency** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **description** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **design** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **destination_file_path** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **dimensions** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **discussion** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **docs-get** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **docs-search** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **doing** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **don** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **download** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **downloading** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## E
+
+- **edge** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **edit** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **edit_image** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **edits** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **efficiency** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **efficient** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **efficiently** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **ellipsis** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **enable** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **enable_stripe** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **end** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **ensure** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **entity** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **env** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **error** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **etc** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **everything** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **exact** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **exactly** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **example** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **examples** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **excel** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **exclude_pattern** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **export** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## F
+
+- **false** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **fast** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **fetch** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **fetches** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **file** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **file_path** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **files** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **finding** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **first** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **first_replaced_line** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **flowcharts** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **focus** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **follow** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **fonts** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **footer** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **for** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **format** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **formats** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **function** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+
+## G
+
+- **gantt** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **gather** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **general** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **generate_image** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **generates** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **get** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **get_security_scan_results** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **get_table_schema** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **github\** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **given** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **good** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **gpt5\** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **gradients** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **great** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **guidelines** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+
+## H
+
+- **hacky** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **handles** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **height** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **hello** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **here** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **hourly** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **however** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **hsl** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **html** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **https://example.com** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **https://example.com/image.png** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## I
+
+- **image** - from [Agent Prompt.txt_kw.md](Agent Prompt.txt_kw.md)
+- **image_paths** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **import** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **important** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **include** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **include_pattern** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **includes** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **interface** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+## L
+
+- **last** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **last_replaced_line** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **line** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **lines** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **lodash** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **lodash@latest** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **lov-add-dependency** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **lov-copy** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+- **lov-delete** - from [Agent Tools.json_kw.md](Agent Tools.json_kw.md)
+
+---
+**Total unique keywords:** 9
